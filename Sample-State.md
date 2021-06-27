@@ -114,6 +114,34 @@
     }
   },
 
+  "categories" : {
+    "biId" : {
+      "7" : {
+        "id" : 7,
+        "genre" : "Sports",
+        "description" : "Destination anything sports related"
+      },
+
+      "biId": {
+        "35": {
+          "id": 35,
+          "genre": "Music",
+          "description": "Discover you music tastes"
+        },
+
+        "biId": {
+          "75": {
+            "id": 75,
+            "genre": "Charity",
+            "description": "Come have fun for a good cause"
+          }
+        }
+      },
+
+    "allIds" : [7, 35, 75]
+    }
+  },
+
   "ui" : {
     "loading" : false,
     "modal" : "signup"
