@@ -112,5 +112,20 @@
 
       "allIds": [12, 89, 82]
     }
+  },
+
+  "ui" : {
+    "loading" : false,
+    "modal" : "signup"
+  },
+
+  "session" : {
+    "currentUserId": 33,
+    "events_registered": 2
+  },
+
+  "errors" : {
+    "login" : ["Incorrect username or password"],
+    "signUp" : ["Invallid username or password"]
   }
 }
