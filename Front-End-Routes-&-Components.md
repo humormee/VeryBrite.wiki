@@ -16,9 +16,9 @@ The following routes render in the `App` Component, in between the `NavBar` and 
     * LoginForm
 * `/events/new`
     * EventForm
-* `/events/:id`
-    * EventShow
 * `/events/:id/edit`
+    * EventForm
+* `/events/:id`
     * EventShow
 * `/users/:id/`
     * UserProfile
