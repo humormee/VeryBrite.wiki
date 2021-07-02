@@ -1,6 +1,3 @@
-# **MVP List**
-
-***
 VeryBrite is a website that lets you, a now healthy and definitely vaccinated person, find an event near you. Users are able to both register for and host events. Congrats on taking your first step for re-entering society!
 
 ### 1. Hosting on Heroku(0.5 days)
