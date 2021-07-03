@@ -3,7 +3,6 @@
   "entities": {
 
     "users" : {
-      "byId" : {
         "7" : {
           "id" : 7,
           "userId" : 3,
@@ -24,13 +23,9 @@
           "email": "scottstots@gmail.com",
           "name": "Michael Scott"
         }
-      },
-
-      "allIds" : [7, 2, 9]
     },
 
     "events" : {
-      "byId" : {
         "3" : {
           "id" : 3,
           "title" : "Watch Party",
@@ -58,14 +53,10 @@
           "start_time": "9:00AM CT",
           "end_time": "11:00AM CT",
           "category": "Board Games"
-        }
-      },
-      
-      "allIds" : [3, 12, 54]
+        }      
     },
 
     "registration" : {
-      "byId" : {
         "1" : {
           "id" : 1,
           "attendee_id" : 4,
@@ -83,14 +74,9 @@
           "attendee_id": 233,
           "event_id": 12
         }
-      },
-
-      "allIds" : [1, 17, 56]
-
     },
 
     "bookmarks" : {
-      "byId": {
         "12" : {
           "id": 12,
           "bookmark_id" : 67,
@@ -108,37 +94,28 @@
           "bookmark_id": 97,
           "event_id": 4
         }
-      },
-
-      "allIds": [12, 89, 82]
     }
   },
 
   "categories" : {
-    "biId" : {
       "7" : {
         "id" : 7,
         "genre" : "Sports",
         "description" : "Destination anything sports related"
       },
 
-      "biId": {
-        "35": {
+       "35": {
           "id": 35,
           "genre": "Music",
           "description": "Discover you music tastes"
         },
 
-        "biId": {
           "75": {
             "id": 75,
             "genre": "Charity",
             "description": "Come have fun for a good cause"
           }
         }
-      },
-
-    "allIds" : [7, 35, 75]
     }
   },
 
